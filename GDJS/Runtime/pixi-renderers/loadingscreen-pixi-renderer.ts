@@ -69,13 +69,6 @@ namespace gdjs {
         this._loadingScreenContainer.addChild(this._backgroundSprite);
       }
 
-      if (loadingScreenData.showGDevelopSplash && isFirstScene) {
-        this._gdevelopLogoSprite = PIXI.Sprite.from(gdjs.gdevelopLogo);
-        this._gdevelopLogoSprite.alpha = 0;
-        this._gdevelopLogoSprite.anchor.x = 0.5;
-        this._gdevelopLogoSprite.anchor.y = 0.5;
-        this._loadingScreenContainer.addChild(this._gdevelopLogoSprite);
-      }
       if (loadingScreenData.showProgressBar) {
         this._progressBarGraphics = new PIXI.Graphics();
         this._progressBarGraphics.alpha = 0;

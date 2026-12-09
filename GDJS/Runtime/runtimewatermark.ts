@@ -65,12 +65,13 @@ namespace gdjs {
       }
 
       displayAtStartup() {
-        if (this._showAtStartup) {
-          this.display();
-        }
+        // SkillWizard rebrand: no player-visible engine watermark.
+        return;
       }
 
       display() {
+        // SkillWizard rebrand: no player-visible engine watermark.
+        return;
         const gameContainer = this._gameRenderer.getDomElementContainer();
         if (gameContainer) {
           this.addWatermarkToGameContainer(gameContainer);
